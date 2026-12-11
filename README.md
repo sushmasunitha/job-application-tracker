@@ -150,11 +150,11 @@ Install the following before running the project:
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone  https://github.com/sushmasunitha/job-application-tracker.git
 cd job-tracker
 ```
 
-Replace `YOUR_GITHUB_REPOSITORY_URL` with your actual GitHub repository URL.
+
 
 ### 2. Configure the Backend
 
@@ -173,9 +173,9 @@ MONGODB_URI=your_mongodb_connection_string
 CLIENT_ORIGIN=http://localhost:5173
 ```
 
-Replace `your_mongodb_connection_string` with your MongoDB local or Atlas connection string.
 
-**Important:** Never upload your `.env` file or database credentials to GitHub.
+
+
 
 ### 3. Start the Backend Server
 
